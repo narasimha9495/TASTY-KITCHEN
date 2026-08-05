@@ -1,5 +1,5 @@
 .navigation-bar {
-  background: #f8fafc;
+  background: #faf6f0;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -66,7 +66,7 @@
   font-size: 16px;
   line-height: 26px;
   letter-spacing: -0.355556px;
-  color: #334155;
+  color: #3d2c1e;
 }
 
 .home-item-mobile-active {
@@ -86,7 +86,7 @@
   font-size: 16px;
   line-height: 26px;
   letter-spacing: -0.355556px;
-  color: #334155;
+  color: #3d2c1e;
   margin-left: 24px;
 }
 
@@ -143,7 +143,7 @@
   font-size: 16px;
   line-height: 26px;
   letter-spacing: -0.355556px;
-  color: #334155;
+  color: #3d2c1e;
   list-style-type: none;
 }
 
@@ -165,7 +165,7 @@
   font-size: 16px;
   line-height: 26px;
   letter-spacing: -0.355556px;
-  color: #334155;
+  color: #3d2c1e;
   list-style-type: none;
   margin-left: 32px;
 }
